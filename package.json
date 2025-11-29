@@ -1,0 +1,19 @@
+{
+  "name": "art-institute-chicago-api",
+  "version": "1.0.0",
+  "description": "Application Node.js pour explorer l'API du Art Institute of Chicago",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "download": "node src/downloader.js",
+    "download-images": "node src/download-images.js"
+  },
+  "keywords": ["art", "api", "museum", "chicago"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3"
+  }
+}
